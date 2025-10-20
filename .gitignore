@@ -1,0 +1,9 @@
+# Ignore the large CSV file
+complaints.csv
+
+# Ignore processed data files (if any were saved locally)
+*.csv
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
